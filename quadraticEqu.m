@@ -1,3 +1,15 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Quadratic Equation Solver and Visualizer
+%
+% Solves f(x) = ax² + bx + c using the quadratic formula, prints the
+% roots to the console, and plots the parabola with roots highlighted.
+%
+% Model:  f(x) = ax² + bx + c  →  x = (-b ± √(b²-4ac)) / 2a
+%
+% Author: Mohamed GALY
+% Date: 2026
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 %--- Coefficients of the quadratic function ---%
 a = 1;
 b = 2;

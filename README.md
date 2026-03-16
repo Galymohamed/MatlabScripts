@@ -1,17 +1,46 @@
-# Function of the Second Degree (MATLAB)
+# Simple Quadratic Equation (MATLAB)
 
-## Overview
-This repository contains a single MATLAB script that solves and plots a **function of the second degree** (quadratic function):
+A MATLAB script that solves and plots a quadratic function using the quadratic formula.
 
-\[
-f(x) = ax^2 + bx + c
-\]
+**Model:**
 
-## Coefficients
-The script uses coefficients a=1, b=2, c=3 by default.
+$$f(x) = ax^2 + bx + c \quad \Rightarrow \quad x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$$
 
-## Info
-The script calculates the roots using the quadratic formula, displays them in the console, and plots the function along with its roots on a graph. 
-The script is designed to be reused with other coefficients with miniaml changes!
+---
 
+## What it does
 
+- Computes the two roots (x1, x2) and prints them to the console
+- Plots the parabola over a defined x range
+- Highlights the roots on the graph with markers
+
+## Default Coefficients
+
+| Parameter | Value |
+|-----------|-------|
+| a | 1 |
+| b | 2 |
+| c | -3 |
+
+Roots: **x1 = 1**, **x2 = -3**
+
+---
+
+## Usage
+
+Open `quadraticEqu.m` in MATLAB and run it. Change `a`, `b`, `c` at the top of the script to solve for any quadratic.
+
+## Requirements
+
+- MATLAB (any recent version)
+- No additional toolboxes required
+
+---
+
+## Author
+
+**Mohamed GALY**
+
+## License
+
+MIT License — see [LICENSE](LICENSE) for details.
